@@ -794,7 +794,14 @@
     "date": "2026-12-04",
     "predicted_high": 91.44432158966757,
     "nws_high": 85.0,
-    "actual_high": null,
+    "actual_high": 84.0,
     "timestamp": "2026-12-04T18:41:23.387741"
+  },
+  {
+    "date": "2026-12-05",
+    "predicted_high": 91.44432158966757,
+    "nws_high": 85.0,
+    "actual_high": null,
+    "timestamp": "2026-12-05T18:36:57.974834"
   }
 ]
